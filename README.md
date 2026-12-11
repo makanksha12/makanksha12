@@ -104,8 +104,8 @@
 
 | Project | Description | Technologies |
 |:---:|:---|:---:|
-| 🎓 [Student Management System](https://github.com/makanksha12/student_management_system) | Manage student information and records. | Python, Django, HTML, CSS |
-| 👨‍💼 [Employee Management System](https://github.com/makanksha12/employee_management_system) | Manage employee information and records. | Python, Django, HTML, CSS |
+| 🎓 [Student Management System](https://github.com/makanksha12/student-management-system) | Manage student information and records. | Python, Django, HTML, CSS |
+| 👨‍💼 [Employee Management System](https://github.com/makanksha12/employee-management-system) | Manage employee information and records. | Python, Django, HTML, CSS |
 
 </div>
 
